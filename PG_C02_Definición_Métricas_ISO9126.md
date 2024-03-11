@@ -3,8 +3,8 @@
 |----------------------|--------------------------|
 | Propósito            |Evaluar la capacidad de las herramientas de análisis de calidad de código para ser compatibles con diferentes lenguajes de programación.                          |
 | Método de aplicación |Seleccionar una herramienta de análisis de calidad de código y determinar la lista de lenguajes de programación que soporta oficialmente                          |
-| Medición fórmula     |%Compatibilidad=(Nº de lenguajes soportados / Nº de lenguajes evaluados)×100                          |
-| Interpretación       |Un valor cercano al 100% indica una alta compatibilidad con una amplia variedad de lenguajes de programación.                                                   Un valor bajo sugiere limitaciones en la capacidad de la herramienta para analizar la calidad del código en diferentes lenguajes.|
+| Medición fórmula     |%Compatibilidad = (Nº de lenguajes soportados / Nº de lenguajes evaluados)×100                          |
+| Interpretación       |- Un valor cercano al 100% indica una alta compatibilidad con una amplia variedad de lenguajes de programación. <br> - Un valor bajo sugiere limitaciones en la capacidad de la herramienta para analizar la calidad del código en diferentes lenguajes.|
 | Tipo escala          |Porcentaje|
 | Tipo medida          |X = Cuantitativa|
 | Fuente de medición   |Documentación oficial de cada herramienta.|
@@ -15,10 +15,10 @@
 |----------------------|--------------------------|
 | Propósito            | Número de características ofrecidas en la ISO9126 soporta la herramienta.                    |
 | Método de aplicación |   Cuenta el número de características soportadas.                       |
-| Medición fórmula     |   x=Número de características.                       |
-| Interpretación       |  0<= X, Cuanto mayor sea X, mejor.                    |
+| Medición fórmula     |   X = Número de características.                       |
+| Interpretación       |  0 <= X, Cuanto mayor sea X, mejor.                    |
 | Tipo escala          |     Ratio.                     |
-| Tipo medida          |      X= Cuantitativa.                   |
+| Tipo medida          |      X = Cuantitativa.                   |
 | Fuente de medición   |      Documentación oficial de cada herramienta.                     |
 
 
@@ -27,11 +27,11 @@
 |----------------------|--------------------------|
 | Propósito            |Evaluar si la herramienta de análisis de calidad de código es independiente y puede ejecutarse localmente, o si está exclusivamente accesible a través de un servicio en la nube.                          |
 | Método de aplicación | Revisar la documentación de la herramienta para determinar si puede instalarse y ejecutarse localmente o si depende exclusivamente de servicios en la nube. También se puede verificar a través de la configuración y opciones de implementación proporcionadas por la herramienta.                         |
-| Medición fórmula     | Número de métricas soportadas.                         |
-| Interpretación       |"Local" indica que la herramienta es completamente independiente y puede ejecutarse localmente. "Cloud" indica que la herramienta solo está disponible a través de un servicio en la nube y no puede utilizarse de forma local. "Ambos" indica que la herramienta puede funcionar tanto localmente como a través de un servicio en la nube.                          |
+| Medición fórmula     | Aplicación en "Local" o en "Cloud" |
+| Interpretación       |- "Local" indica que la herramienta es completamente independiente y puede ejecutarse localmente.<br>- "Cloud" indica que la herramienta solo está disponible a través de un servicio en la nube y no puede utilizarse de forma local.<br>-  "Ambos" indica que la herramienta puede funcionar tanto localmente como a través de un servicio en la nube.                          |
 | Tipo escala          |Nominal                   |
 | Tipo medida          |Métrica cualitativa                          |
-| Fuente de medición   |Documentación oficial de cada herramienta y configuracion de la aplicación.                           |
+| Fuente de medición   |Documentación oficial de cada herramienta y configuración de la aplicación.                           |
 
 
 | Nombre medida 4      | Exportación de resultados					  |
@@ -39,21 +39,21 @@
 | Propósito            | ¿Permite generar informes automáticos en distintos formatos?                          |
 | Método de aplicación | Comprobar si la herramienta nos da la posibilidad de exportar un reporte sobre el proyecto evaluado en uno o más formatos                 |
 | Medición fórmula     | X = Verdadero o Falso                          |
-| Interpretación       | - Si X = Verdadero, permite hacer reportes <BR> - Si X = Falso, no permite hacer reportes                          |
-| Tipo escala          | Booleana, 2 valores, Verdadero o Falso                          |
+| Interpretación       | - Si X = Verdadero, permite hacer reportes <br> - Si X = Falso, no permite hacer reportes                          |
+| Tipo escala          | Booleana, 2 valores: Verdadero o Falso                          |
 | Tipo medida          | Nominal                         |
 | Fuente de medición   | Documentación oficial de cada herramienta                         |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Reglas de análisis |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Permisibilidad de la herramienta para configurar reglas de análisis y calidad. |
+| Método de aplicación | Debemos comprobar si la herramienta permite la configuración y/o modificación de las reglas de análisis y calidad |
+| Medición fórmula     | X = Verdadero o Falso. |
+| Interpretación       | - Si X = Verdadero, si permite la configuración. <br> - Si X = Falso, si no la permite. |
+| Tipo escala          | Booleana, 2 valores: Verdadero o Falso. |
+| Tipo medida          | Nominal |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
 | Nombre medida 6      | Cantidad de métricas						  |
