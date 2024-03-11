@@ -1,11 +1,12 @@
-|                            | Codacy | Codebeat | Code Climate | SonarQube |
-|----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
+
+# Añadir videito to wapo
+|                            | Codacy | Codebeat | Code Climate |
+|----------------------------|--------|----------|--------------|
+| Compatibilidad con Lenguajes de Programación 	         |        | 	     |		        |	        
+| Caracteristicas ofrecidas	         |        | 	     |		        |	        | 
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nuve	         |        | 	     |		        |	         
+| Exportación de resultados	         |        | 	     |		        |	         
+| Reglas de análisis	         |        | 	     |		        |	        
+| Cantidad de métricas	         |        | 	     |		        |	    
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
