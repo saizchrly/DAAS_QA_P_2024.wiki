@@ -22,15 +22,15 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar si la herramienta de análisis de calidad de código es independiente y puede ejecutarse localmente, o si está exclusivamente accesible a través de un servicio en la nube.                          |
+| Método de aplicación | Revisar la documentación de la herramienta para determinar si puede instalarse y ejecutarse localmente o si depende exclusivamente de servicios en la nube. También se puede verificar a través de la configuración y opciones de implementación proporcionadas por la herramienta.                         |
+| Medición fórmula     | Número de métricas soportadas.                         |
+| Interpretación       |"Local" indica que la herramienta es completamente independiente y puede ejecutarse localmente. "Cloud" indica que la herramienta solo está disponible a través de un servicio en la nube y no puede utilizarse de forma local. "Ambos" indica que la herramienta puede funcionar tanto localmente como a través de un servicio en la nube.                          |
+| Tipo escala          |Nominal                   |
+| Tipo medida          |Métrica cualitativa                          |
+| Fuente de medición   |Documentación oficial de cada herramienta y configuracion de la aplicación.                           |
 
 
 | Nombre medida 4      | 						  |
