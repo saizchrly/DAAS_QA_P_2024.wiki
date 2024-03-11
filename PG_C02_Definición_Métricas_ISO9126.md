@@ -11,15 +11,16 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | 	Características ofrecidas					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Número de características ofrecidas en la ISO9126 soporta la herramienta.                    |
+| Método de aplicación |   Cuenta el número de características soportadas.                       |
+| Medición fórmula     |   x=Número de características.                       |
+| Interpretación       |  0<= X, Cuanto mayor sea X, mejor.                    |
+| Tipo escala          |     Ratio.                     |
+| Tipo medida          |      X= Contador.                   |
+| Fuente de medición   |      Documentación oficial.                     |
+
 
 
 | Nombre medida 3      | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube						  |
@@ -56,16 +57,6 @@
 
 
 | Nombre medida 6      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
-
-| Nombre medida 7     | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
