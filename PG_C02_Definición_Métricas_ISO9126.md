@@ -6,7 +6,7 @@
 | Medición fórmula     |%Compatibilidad=(Nº de lenguajes soportados / Nº de lenguajes evaluados)×100                          |
 | Interpretación       |Un valor cercano al 100% indica una alta compatibilidad con una amplia variedad de lenguajes de programación.                                                   Un valor bajo sugiere limitaciones en la capacidad de la herramienta para analizar la calidad del código en diferentes lenguajes.|
 | Tipo escala          |Porcentaje|
-| Tipo medida          |Cuantitativa|
+| Tipo medida          |X = Cuantitativa|
 | Fuente de medición   |Documentación oficial de cada herramienta.|
 
 
@@ -18,8 +18,8 @@
 | Medición fórmula     |   x=Número de características.                       |
 | Interpretación       |  0<= X, Cuanto mayor sea X, mejor.                    |
 | Tipo escala          |     Ratio.                     |
-| Tipo medida          |      X= Contador.                   |
-| Fuente de medición   |      Documentación oficial.                     |
+| Tipo medida          |      X= Cuantitativa.                   |
+| Fuente de medición   |      Documentación oficial de cada herramienta.                     |
 
 
 
@@ -34,15 +34,15 @@
 | Fuente de medición   |Documentación oficial de cada herramienta y configuracion de la aplicación.                           |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Exportación de resultados					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite generar informes automáticos en distintos formatos?                          |
+| Método de aplicación | Comprobar si la herramienta nos da la posibilidad de exportar un reporte sobre el proyecto evaluado en uno o más formatos                 |
+| Medición fórmula     | X = Verdadero o Falso                          |
+| Interpretación       | - Si X = Verdadero, permite hacer reportes <BR> - Si X = Falso, no permite hacer reportes                          |
+| Tipo escala          | Booleana, 2 valores, Verdadero o Falso                          |
+| Tipo medida          | Nominal                         |
+| Fuente de medición   | Documentación oficial de cada herramienta                         |
 
 
 | Nombre medida 5      | 						  |
