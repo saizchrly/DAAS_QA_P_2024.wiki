@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | Compatibilidad con Lenguajes de Programación						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar la capacidad de las herramientas de análisis de calidad de código para ser compatibles con diferentes lenguajes de programación.                          |
+| Método de aplicación |Seleccionar una herramienta de análisis de calidad de código y determinar la lista de lenguajes de programación que soporta oficialmente                          |
+| Medición fórmula     |%Compatibilidad=(Nº de lenguajes soportados / Nº de lenguajes evaluados)×100                          |
+| Interpretación       |Un valor cercano al 100% indica una alta compatibilidad con una amplia variedad de lenguajes de programación.                                                   Un valor bajo sugiere limitaciones en la capacidad de la herramienta para analizar la calidad del código en diferentes lenguajes.|
+| Tipo escala          |Porcentaje|
+| Tipo medida          |Cuantitativa|
+| Fuente de medición   |Documentación oficial de cada herramienta.|
 
 
 
