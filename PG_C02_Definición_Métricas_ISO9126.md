@@ -56,12 +56,12 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Cantidad de métricas						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuántas métricas es capaz de soportar la herramienta?                         |
+| Método de aplicación | Contabilizar el número de métricas de calidad soportadas                          |
+| Medición fórmula     | X = número de métricas contadas                         |
+| Interpretación       | 0 <= X, a mayor número mejor es la herramienta                         |
+| Tipo escala          | Porcentaje                         |
+| Tipo medida          | Cuantitativa                         |
+| Fuente de medición   | Documentación oficial de cada herramienta                         |
