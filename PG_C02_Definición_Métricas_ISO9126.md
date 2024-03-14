@@ -37,12 +37,12 @@
 | Nombre medida 4      | Exportación de resultados					  |
 |----------------------|--------------------------|
 | Propósito            | ¿Permite generar informes automáticos en distintos formatos?                          |
-| Método de aplicación | Comprobar si la herramienta nos da la posibilidad de exportar un reporte sobre el proyecto evaluado en uno o más formatos                 |
-| Medición fórmula     | X = Verdadero o Falso                          |
-| Interpretación       | - Si X = Verdadero, permite hacer reportes <br> - Si X = Falso, no permite hacer reportes                          |
-| Tipo escala          | Booleana, 2 valores: Verdadero o Falso                          |
-| Tipo medida          | Nominal                         |
-| Fuente de medición   | Documentación oficial de cada herramienta                         |
+| Método de aplicación | Comprobar si la herramienta nos da la posibilidad de exportar un reporte sobre el proyecto evaluado en uno o más formatos.                 |
+| Medición fórmula     | X = *Verdadero* o *Falso*.                          |
+| Interpretación       | - Si X = *Verdadero*, permite hacer reportes <br> - Si X = *Falso*, no permite hacer reportes.                          |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*.                         |
+| Tipo medida          | Nominal.                         |
+| Fuente de medición   | Documentación oficial de cada herramienta o prueba de la herramienta.                         |
 
 
 | Nombre medida 5      | Reglas de análisis |
@@ -59,12 +59,12 @@
 | Nombre medida 6      | Cantidad de métricas						  |
 |----------------------|--------------------------|
 | Propósito            | ¿Cuántas métricas es capaz de soportar la herramienta?                         |
-| Método de aplicación | Contabilizar el número de métricas de calidad soportadas                          |
-| Medición fórmula     | X = número de métricas contadas                         |
-| Interpretación       | 0 <= X, a mayor número mejor es la herramienta                         |
-| Tipo escala          | Porcentaje                         |
-| Tipo medida          | Cuantitativa                         |
-| Fuente de medición   | Documentación oficial de cada herramienta                         |
+| Método de aplicación | Contabilizar el número de métricas de calidad soportadas.                         |
+| Medición fórmula     | X = *número de métricas contadas*.                         |
+| Interpretación       | 0 <= X, a mayor número mejor es la herramienta .                        |
+| Tipo escala          | Ratio.                         |
+| Tipo medida          | Cuantitativa.                         |
+| Fuente de medición   | Documentación oficial de cada herramienta.                         |
 
 | Nombre medida 7      | Badges |
 |----------------------|--------------------------|
