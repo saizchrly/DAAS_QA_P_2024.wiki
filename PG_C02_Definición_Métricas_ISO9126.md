@@ -65,3 +65,13 @@
 | Tipo escala          | Porcentaje                         |
 | Tipo medida          | Cuantitativa                         |
 | Fuente de medición   | Documentación oficial de cada herramienta                         |
+
+| Nombre medida 7      | Badges |
+|----------------------|--------------------------|
+| Propósito            | ¿Permite la generación de Badges? |
+| Método de aplicación | comprobacion de la hherramienta para el soporte de la creación de uno o más badges |
+| Medición fórmula     | X = número de badges que la herramienta permite exportar. |
+| Interpretación       | 0 <= X, a mayor número mejor es la herramienta                         |
+| Tipo escala          | Ratio |
+| Tipo medida          | cuantitativa |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
