@@ -15,10 +15,10 @@
 |----------------------|--------------------------|
 | Propósito            | Número de características ofrecidas en la ISO9126 soporta la herramienta.                    |
 | Método de aplicación |   Cuenta el número de características soportadas.                       |
-| Medición fórmula     |   X = Número de características.                       |
+| Medición fórmula     |   X = *Número de características*.                       |
 | Interpretación       |  0 <= X, Cuanto mayor sea X, mejor.                    |
 | Tipo escala          |     Ratio.                     |
-| Tipo medida          |      X = Cuantitativa.                   |
+| Tipo medida          | Cuantitativa.                   |
 | Fuente de medición   |      Documentación oficial de cada herramienta.                     |
 
 
@@ -48,10 +48,10 @@
 | Nombre medida 5      | Reglas de análisis |
 |----------------------|--------------------------|
 | Propósito            | Permisibilidad de la herramienta para configurar reglas de análisis y calidad. |
-| Método de aplicación | Debemos comprobar si la herramienta permite la configuración y/o modificación de las reglas de análisis y calidad |
-| Medición fórmula     | X = Verdadero o Falso. |
-| Interpretación       | - Si X = Verdadero, si permite la configuración. <br> - Si X = Falso, si no la permite. |
-| Tipo escala          | Booleana, 2 valores: Verdadero o Falso. |
+| Método de aplicación | Debemos comprobar si la herramienta permite la configuración y/o modificación de las reglas de análisis y calidad. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite. |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
 | Tipo medida          | Nominal |
 | Fuente de medición   | Documentación oficial de cada herramienta. |
 
@@ -69,9 +69,9 @@
 | Nombre medida 7      | Badges |
 |----------------------|--------------------------|
 | Propósito            | ¿Permite la generación de Badges? |
-| Método de aplicación | comprobacion de la hherramienta para el soporte de la creación de uno o más badges |
-| Medición fórmula     | X = número de badges que la herramienta permite exportar. |
-| Interpretación       | 0 <= X, a mayor número mejor es la herramienta                         |
-| Tipo escala          | Ratio |
-| Tipo medida          | cuantitativa |
+| Método de aplicación | Comprobación de la herramienta para el soporte de la creación de uno o más badges. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite.         |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
+| Tipo medida          | Nominal. |
 | Fuente de medición   | Documentación oficial de cada herramienta. |
