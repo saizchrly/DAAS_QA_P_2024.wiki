@@ -17,7 +17,6 @@ Para tener a mano la calificación "GPA" de calidad que proporciona Codebeat, la
 
 Por último, cabe mencionar que Codebeat es una aplicación gratuita, pero esta opción solo está disponible para repositorios públicos. La opción de pago, que tiene un costo de 20$ al mes, permite el uso ilimitado de repositorios privados y ofrece un servicio dedicado.
 
-
 ## Conclusiones Codacy
 
 
