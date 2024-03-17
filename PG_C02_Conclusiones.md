@@ -38,4 +38,13 @@ También añadir, que tanto el número de métricas disponibles como las reglas 
 
 Se puede concluir entonces que Code Climate es una buena herramienta para el monitoreo de calidad del software, pero solo si se trata de un equipo de desarrollo que utilice lenguajes comunes y no buesque gran cantidad de métricas, o por contrario, un equipo de desarrollo que cuente con los conocimientos para crear esas propias métricas personalizadas.
 
-## Conclusión de general 
+## Conclusión de general
+Entre las tres herramientas disponibles, la más adecuada para el monitoreo de calidad del software sería Codacy, pues su abanico de lenguajes con los que es compatible es muchísimo mayor que en el resto de herramientas.
+
+Su integración sin problemas en los flujos de trabajo existentes permite una revisión continua del código y proporciona retroalimentación inmediata sobre la calidad del trabajo realizado.
+
+Además es una herramienta muy centrada y puntera en coneguir la mayor seguridad posible en los códigos en los que se utiliza.
+
+También tiene una gran facilidad de adaptación para cada proyecto y equipo de desarrollo, permitiéndonos establecer nuevos estándares de calidad de código totalmente personalizados.
+
+Es por todo esto, que Codacy es una herramienta muy sólida y completa que nos permite mejorar en gran medida la calidad durante el desarollo del software.
