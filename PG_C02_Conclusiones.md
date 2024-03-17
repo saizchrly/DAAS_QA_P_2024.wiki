@@ -27,10 +27,15 @@ Por lo tanto, elegir Codacy puede ser bueno para cualquier equipo de desarrollo 
 
 
 
-
-
 ## Conclusiones Code Climate
+Code Climate es una herramienta de análisis de código centrada en la mantenibilidad del mismo, que nos ofrece distintas caraterísticas con las que podemos, mediante distintas métricas analizar tanto la mantenibilidad como la calidad del código entre otras muchas cosas.
 
+Se podría decir que la herramienta no tiene una gran compatibilidad en cuanto a los distintos lenguajes de programación que soporta, pues solo son 11 con respecto a la gran cantidad de ellos que existen. 
 
+A su favor, cabe destacar que nos permite tanto trabajar en local como en la nube, aportándonos mayor seguridad y operabilidad, además, también nos permite realizar reportes con los resultados obtenidos para poder realizar distintos análisis, aunque todo esto, se realiza mediante la ayuda de aplicaciones externas.
+
+También añadir, que tanto el número de métricas disponibles como las reglas de análisis son ampliables, es decir, aunque por defecto no sean muchas las métricas disponibles, si se pueden añadir más mediante scripts o diferentes plugins.
+
+Se puede concluir entonces que Code Climate es una buena herramienta para el monitoreo de calidad del software, pero solo si se trata de un equipo de desarrollo que utilice lenguajes comunes y no buesque gran cantidad de métricas, o por contrario, un equipo de desarrollo que cuente con los conocimientos para crear esas propias métricas personalizadas.
 
 ## Conclusión de general 
