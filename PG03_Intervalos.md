@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
+| Cristian Fernández Martínez                |    [0,0]      |  [5,5]        |   [28,28]      |  [290,290]         |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
+| Cristian Fernández Martínez                 | [1,16]        |   [5,10]      |  [0,1]       |  [1,1]       |   [0,0]      |  [0,0]       |  [21,71]        |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
+| Cristian Fernández Martínez                 | [0,0]          |  [1,10]         |   [8,31]        |  [21,71]          |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
@@ -36,7 +36,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | TLLOC    |
 |------------------|----------|----------|
-|                  |          |          |
+|    Cristian Fernández Martínez              |    [1,2]      |   [1,2]       |
 |                  |          |          |
 |                  |          |          |
 |                  |          |          |
