@@ -23,7 +23,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno3/Grupo3   | Componente 31                                        |              |
+| Cristian Fernández Martínez/Grupo D  | [Telegram Bot API](https://github.com/pengrad/java-telegram-bot-api) es una API implementada en Java cuya funcionalidad es la de permitir a los usuarios crear distintos bots de Telegram personalizables.                                      |  290            |
 | Alumno3/Grupo3   | Componente 32                                        |              |
 | Alumno3/Grupo3   | Componente 33                                        |              |
 | Alumno3/Grupo3   | Componente 34                                        |              |
