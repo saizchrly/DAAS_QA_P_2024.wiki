@@ -26,7 +26,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Comments      |    Métodos       |       [calculateBishopLegals](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java )      |     986-1066     |     - Revisión manual por avisos de complejidad en PMD <br> - NPathComplexity <br>- CognitiveComplexity <br>	- CyclomaticComplexity:|                    |
+|      Comments      |    Métodos       |       [calculateBishopLegals](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java )      |     986 -1066     |     - Revisión manual por avisos de complejidad en PMD <br> - NPathComplexity <br>- CognitiveComplexity <br>	- CyclomaticComplexity:|                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|God Class|Clase|[PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java)             | Conjunto completo de la clase          | Aviso de God Class por parte de PMD                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -50,7 +50,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Duplicated Code| Método | [Piece](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)| 590 - 837| Aviso de Duplicated Code en InCode |                    |                     |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
